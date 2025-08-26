@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Salut, je suis Sainwil
 
-<!--
-**sainwil/sainwil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bienvenue sur mon profil GitHub !  
+Je suis un développeur passionné par le web et toujours en apprentissage pour améliorer mes compétences.
 
-Here are some ideas to get you started:
+## 🚀 Mes projets
+- [tiecoura-](https://github.com/sainwil/tiecoura-) – Projet principal que je développe actuellement.
+- [alimentation](https://github.com/sainwil/alimentation) – Projet lié à l’alimentation et à la gestion de données.
+- [Travel Agency](https://github.com/sainwil/travel-agency) – Page web HTML/CSS pour une agence de voyage, incluant planification, contact et présentation des destinations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Compétences
+- HTML, CSS, Bootstrap
+- Git & GitHub
+- Développement web
+
+## 📫 Me contacter
+- Email : [tiecouraw@gmail.com](mailto:tiecouraw@gmail.com)
+- LinkedIn : [wilfried-tiecoura](https://www.linkedin.com/in/wilfried-tiecoura)
+
